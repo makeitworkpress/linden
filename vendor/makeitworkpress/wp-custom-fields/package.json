@@ -1,15 +1,13 @@
 {
     "name": "wp-custom-fields",
     "version": "1.0.0",
-    "author": "Michiel Tramper",
+    "author": "Make it WorkPress",
     "description": "The package for the WP Custom Fields Framework",
     "devDependencies": {
-        "browserify": "latest",
-        "uglify-js": "latest",
-        "watchify": "latest"
+        "@esbuild-plugins/node-resolve": "^0.2.2",
+        "esbuild": "^0.25.0"
     },
     "scripts": {
-        "build-js": "browserify src/assets/js/app.js -o public/js/wpcf.js && uglifyjs public/js/wpcf.js -o public/js/wpcf.min.js -c -m",
-        "watch-js": "watchify src/assets/js/app.js -o public/js/wpcf.js -v"
+        "bundle": "node esbuild.config.js"
     }
 }

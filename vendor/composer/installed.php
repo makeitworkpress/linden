@@ -5,7 +5,7 @@
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
-        'reference' => '978bb8b2ce2a9dde6711555d6873901eb3be0d85',
+        'reference' => 'fb76f9c51a27a51911146d7c0f8e23b6b2b7d3f4',
         'name' => 'makeitworkpress/linden',
         'dev' => true,
     ),
@@ -16,7 +16,7 @@
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
-            'reference' => '978bb8b2ce2a9dde6711555d6873901eb3be0d85',
+            'reference' => 'fb76f9c51a27a51911146d7c0f8e23b6b2b7d3f4',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-config' => array(
@@ -27,7 +27,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => '756df5cf631c8e16654306d3be3d6de538261072',
+            'reference' => '91a3739cf7cb193994e333b7f62c5333b83b88ec',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-custom-fields' => array(
@@ -38,7 +38,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => '0a3bd659c664d863b603e5d679eececac20d0de2',
+            'reference' => '901e56643b9fb2d71dadf7a826eccc13dfcc5a8b',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-enqueue' => array(
@@ -49,7 +49,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => '426f3bebc397c93db29c4714068799b35795ea3b',
+            'reference' => '93c29cb5329a43efb6a25903b5edc8e48d06960f',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-optimize' => array(
@@ -60,7 +60,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => '23c28d3c2757bc4505b49b7de9c0316189c1c9cc',
+            'reference' => 'b86c595c5a2bf1a66e7f874ec0983ea088901a7d',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-register' => array(
@@ -71,7 +71,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => '6ea543389d338e84cb5446f679d645d7a0220614',
+            'reference' => 'b686e2f2514a23a77cf4dc8670c9e690c4fdf333',
             'dev_requirement' => false,
         ),
         'makeitworkpress/wp-updater' => array(
@@ -82,7 +82,7 @@
             'aliases' => array(
                 0 => '9999999-dev',
             ),
-            'reference' => 'b31cd18b61116bce0d6905042987342f55f1bc2d',
+            'reference' => 'adb685528dbc574af531ab4751f4f7d500aec379',
             'dev_requirement' => false,
         ),
     ),
