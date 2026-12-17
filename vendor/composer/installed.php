@@ -3,7 +3,7 @@
         'name' => 'makeitworkpress/linden',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '1ee04bff46f45ac290367a1ae4e2baf3232a8dc2',
+        'reference' => 'aa5f6a377fb7aed72a88b9cefa0c97d5b529c560',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'makeitworkpress/linden' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '1ee04bff46f45ac290367a1ae4e2baf3232a8dc2',
+            'reference' => 'aa5f6a377fb7aed72a88b9cefa0c97d5b529c560',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -66,7 +66,7 @@
         'makeitworkpress/wp-register' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '341b1f85523a07e6a1c46d8e375be227e374c30a',
+            'reference' => '6bcb35bf6c112816f5cb9a130a7857c2a557cfd4',
             'type' => 'library',
             'install_path' => __DIR__ . '/../makeitworkpress/wp-register',
             'aliases' => array(
