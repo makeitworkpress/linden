@@ -3,7 +3,7 @@
         'name' => 'makeitworkpress/linden',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'c09879d70fdac03add5bbf189c14942447c386fe',
+        'reference' => 'e4d39107805c54905ec2bc93a1e2c6cc4da48d62',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'makeitworkpress/linden' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'c09879d70fdac03add5bbf189c14942447c386fe',
+            'reference' => 'e4d39107805c54905ec2bc93a1e2c6cc4da48d62',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -33,7 +33,7 @@
         'makeitworkpress/wp-custom-fields' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'e0e4a137a5a6e482284295efdb821518306df44f',
+            'reference' => '543cf5e650b05050a1e568dccd6a601876216d76',
             'type' => 'library',
             'install_path' => __DIR__ . '/../makeitworkpress/wp-custom-fields',
             'aliases' => array(
@@ -44,7 +44,7 @@
         'makeitworkpress/wp-enqueue' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'fa77abc9281b92fa2f3cb7040845d4c34abe198a',
+            'reference' => 'c2817535e1e4025b9d497766f86b6644a3d487ea',
             'type' => 'library',
             'install_path' => __DIR__ . '/../makeitworkpress/wp-enqueue',
             'aliases' => array(
